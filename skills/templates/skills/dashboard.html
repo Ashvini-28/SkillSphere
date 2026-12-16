@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillSphere | Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f5f6ff;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background: linear-gradient(90deg, #5146e5, #9333ea);
+        }
+
+        .navbar-brand {
+            font-size: 25px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .welcome {
+            background: linear-gradient(120deg, #5146e5, #9333ea);
+            color: white;
+            padding: 40px;
+            border-radius: 18px;
+        }
+
+        .dashboard-card {
+            border: none;
+            border-radius: 16px;
+            transition: 0.3s;
+        }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon {
+            font-size: 35px;
+        }
+
+        .add-btn {
+            background-color: #5146e5;
+            color: white;
+            border-radius: 10px;
+            padding: 10px 20px;
+        }
+
+        .add-btn:hover {
+            background-color: #392dbb;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">SkillSphere</a>
+
+            <span class="text-white">
+                Learn | Grow | Achieve
+            </span>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+
+        <!-- Welcome Section -->
+        <div class="welcome mb-5">
+            <h1>Welcome to SkillSphere! 👋</h1>
+
+            <p class="mt-3">
+                Build your skills, track your progress
+                and achieve your learning goals.
+            </p>
+
+            <button class="btn btn-light mt-3">
+                Explore Your Skills
+            </button>
+        </div>
+
+        <!-- Dashboard Heading -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h2>My Dashboard</h2>
+                <p class="text-muted">
+                    Manage your learning journey.
+                </p>
+            </div>
+
+            <button class="btn add-btn">
+                + Add New Skill
+            </button>
+        </div>
+
+        <!-- Dashboard Cards -->
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card dashboard-card shadow-sm p-4">
+                    <div class="icon">📚</div>
+                    <h5 class="mt-3">Total Skills</h5>
+                    <h2>0</h2>
+                    <p class="text-muted">
+                        Skills added to your profile
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card dashboard-card shadow-sm p-4">
+                    <div class="icon">🚀</div>
+                    <h5 class="mt-3">In Progress</h5>
+                    <h2>0</h2>
+                    <p class="text-muted">
+                        Skills you are currently learning
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card dashboard-card shadow-sm p-4">
+                    <div class="icon">🏆</div>
+                    <h5 class="mt-3">Completed</h5>
+                    <h2>0</h2>
+                    <p class="text-muted">
+                        Skills you have mastered
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Empty Skills Section -->
+        <div class="card shadow-sm border-0 rounded-4 mt-5 p-5 text-center">
+
+            <div class="icon">✨</div>
+
+            <h3 class="mt-3">Your learning journey starts here!</h3>
+
+            <p class="text-muted">
+                You haven't added any skills yet.
+                Start by adding your first skill.
+            </p>
+
+            <div>
+                <button class="btn add-btn mt-2">
+                    + Add Your First Skill
+                </button>
+            </div>
+
+        </div>
+
+        <footer class="text-center text-muted mt-5">
+            <p>© 2026 SkillSphere. Keep Learning, Keep Growing! 💜</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
